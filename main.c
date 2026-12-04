@@ -39,11 +39,14 @@ int atualizar_estoque(void) {
 
 /**
  * @brief Avisa quando o estoque está baixo.
+ * @details Alteração 1: passou a exibir também uma mensagem ao concluir a verificação de estoque mínimo
+ *          (novo printf).
  * @return 1 se a função foi executada.
  * @note Requisito: RF0009.
  */
 int alerta_baixo_estoque(void) {
     printf("[RF0009] Alerta de baixo estoque.\n");
+    printf("[RF0009] Verificacao de estoque minimo concluida.\n");
     return 1;
 }
 
