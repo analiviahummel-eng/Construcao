@@ -76,11 +76,14 @@ int registrar_pagamento(void) {
 
 /**
  * @brief Emite o comprovante da venda.
+ * @details Alteração 1: passou a exibir também uma mensagem avisando que o comprovante está pronto
+ *          (novo printf).
  * @return 1 se a função foi executada.
  * @note Requisito: RF0015.
  */
 int emitir_comprovante(void) {
     printf("[RF0015] Comprovante emitido.\n");
+    printf("[RF0015] Comprovante pronto para impressao.\n");
     return 1;
 }
 
