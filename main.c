@@ -86,11 +86,14 @@ int emitir_comprovante(void) {
 
 /**
  * @brief Mostra o relatório de vendas.
+ * @details Alteração 1: passou a exibir também uma mensagem ao final do relatório
+ *          (novo printf).
  * @return 1 se a função foi executada.
  * @note Requisito: RF0008.
  */
 int relatorio_vendas(void) {
     printf("[RF0008] Relatorio de vendas.\n");
+    printf("[RF0008] Relatorio gerado com sucesso.\n");
     return 1;
 }
 
