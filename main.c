@@ -13,11 +13,14 @@
 
 /**
  * @brief Cadastra um produto da loja.
+ * @details Alteração 1: passou a exibir também uma mensagem de confirmação
+ *          após o cadastro (novo printf).
  * @return 1 se a função foi executada.
  * @note Requisito: RF0007.
  */
 int cadastrar_produto(void) {
     printf("[RF0007] Produto cadastrado.\n");
+    printf("[RF0007] Cadastro concluido com sucesso.\n");
     return 1;
 }
 
