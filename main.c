@@ -66,11 +66,14 @@ int registrar_venda(void) {
 
 /**
  * @brief Registra o pagamento de uma venda.
+ * @details Alteração 1: passou a exibir também uma mensagem confirmando o pagamento
+ *          (novo printf).
  * @return 1 se a função foi executada.
  * @note Requisito: RF0010.
  */
 int registrar_pagamento(void) {
     printf("[RF0010] Pagamento registrado.\n");
+    printf("[RF0010] Pagamento confirmado.\n");
     return 1;
 }
 
