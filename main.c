@@ -58,12 +58,15 @@ int cadastrar_cliente(void) {
  * @brief Registra uma venda.
  * @details Alteração 1: passou a exibir também uma mensagem confirmando que a venda foi gravada
  *          (novo printf).
+ * @details Alteração 2: passou a exibir o aviso de que o comprovante
+ *          pode ser emitido (RF0015) após a venda.
  * @return 1 se a função foi executada.
  * @note Requisito: RF0005.
  */
 int registrar_venda(void) {
     printf("[RF0005] Venda registrada.\n");
     printf("[RF0005] Venda gravada com sucesso.\n");
+    printf("[RF0005] Comprovante disponivel para emissao.\n");
     return 1;
 }
 
