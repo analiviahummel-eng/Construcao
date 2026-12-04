@@ -26,11 +26,14 @@ int cadastrar_produto(void) {
 
 /**
  * @brief Atualiza o estoque (entrada ou saída de material).
+ * @details Alteração 1: passou a exibir também uma mensagem confirmando a movimentação de estoque
+ *          (novo printf).
  * @return 1 se a função foi executada.
  * @note Requisito: RF0011.
  */
 int atualizar_estoque(void) {
     printf("[RF0011] Estoque atualizado.\n");
+    printf("[RF0011] Movimentacao de estoque registrada.\n");
     return 1;
 }
 
