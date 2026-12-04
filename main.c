@@ -52,11 +52,14 @@ int alerta_baixo_estoque(void) {
 
 /**
  * @brief Cadastra um cliente.
+ * @details Alteração 1: passou a exibir também uma mensagem de confirmação após o cadastro do cliente
+ *          (novo printf).
  * @return 1 se a função foi executada.
  * @note Requisito: RF0003.
  */
 int cadastrar_cliente(void) {
     printf("[RF0003] Cliente cadastrado.\n");
+    printf("[RF0003] Cadastro do cliente concluido com sucesso.\n");
     return 1;
 }
 
